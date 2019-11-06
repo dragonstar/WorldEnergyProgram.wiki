@@ -1,6 +1,6 @@
 Welcome to the WorldEnergyProgram wiki!
 
-National Grid
+UK National Grid
 
 [Future Energy Scenarios](http://fes.nationalgrid.com/media/1363/fes-interactive-version-final.pdf)
 
