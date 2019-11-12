@@ -14,6 +14,8 @@ UK National Grid
 
 [Immedate action](https://www.businessgreen.com/bg/news-analysis/3078747/national-grid-immediate-action-required-to-ready-uk-energy-system-for-net-zero-target)
 
+[Mains Energy - consumers](https://en.wikipedia.org/wiki/Mains_electricity)
+
 
 
 
