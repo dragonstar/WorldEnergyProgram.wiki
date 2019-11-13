@@ -22,7 +22,7 @@ https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2019.158.01.00
 
 **Aims**
 * to provide final customers – household and business – with safe, secure, sustainable, competitive and affordable energy.
-* ensure the functioning of the internal market for electricity 
+* ensure the fare functioning of the internal market for electricity 
 * renewable sources from small power-generating facilities should be granted priority
 * customers need to be enabled to fully participate in the market on equal footing with other market participants and need to be empowered to manage their energy consumption
 
