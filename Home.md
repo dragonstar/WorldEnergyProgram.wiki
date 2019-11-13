@@ -16,8 +16,10 @@ UK National Grid
 
 [Mains Energy - consumers](https://en.wikipedia.org/wiki/Mains_electricity)
 
-[EU regulations](
+[EU regulations - Energy Union - Internal Market](
 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2019.158.01.0054.01.ENG&toc=OJ:L:2019:158:TOC)
+
+**Aims**
 
 
 
