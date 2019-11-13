@@ -11,6 +11,10 @@ UK National Grid
 [Future energy scenarios in five minutes](http://fes.nationalgrid.com/media/1357/fes-2018-in-5-minutes-web-version.pdf)
 
 [Pathways to 2050](https://www.nationalgrideso.com/news/pathways-2050-national-grid-eso-publishes-2019-future-energy-scenarios)
+ - EVs to have programmable demand (and supply) capability
+ - Homes will need to use 1/3 less energy by greater co-ordination of supply and demand, accoutability & hybrid heat pumps
+
+
 
 [Immedate action](https://www.businessgreen.com/bg/news-analysis/3078747/national-grid-immediate-action-required-to-ready-uk-energy-system-for-net-zero-target)
 
