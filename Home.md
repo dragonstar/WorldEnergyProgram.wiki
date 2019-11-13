@@ -26,5 +26,7 @@ https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2019.158.01.00
 * renewable sources from small power-generating facilities should be granted priority
 * customers need to be enabled to fully participate in the market on equal footing with other market participants and need to be empowered to manage their energy consumption
 
+Chapter 1(d) states:- facilitate the emergence of a well-functioning and transparent wholesale market, contributing to a high level of security of electricity supply, and provide for mechanisms to harmonise the rules for cross-border exchanges in electricity.
+
 
 
