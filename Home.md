@@ -17,8 +17,10 @@ UK National Grid
 
 
 [Immedate action](https://www.businessgreen.com/bg/news-analysis/3078747/national-grid-immediate-action-required-to-ready-uk-energy-system-for-net-zero-target)
+ - Paywall sometimes appears
 
 [Mains Energy - consumers](https://en.wikipedia.org/wiki/Mains_electricity)
+ - Gives backgound of power supply + % of consumers
 
 --------------
 [EU regulations - Energy Union - Internal Market - 2019](
