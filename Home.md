@@ -1,6 +1,9 @@
 Welcome to the WorldEnergyProgram wiki!
 
 Biofuels - 
+ - Biodiesel
+ - - palm oil
+
 add links ...
 
 UK National Grid
