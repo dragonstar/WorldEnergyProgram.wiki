@@ -1,6 +1,6 @@
 Welcome to the WorldEnergyProgram wiki!
 
-Biofuels - destroying our planet
+Biofuels - 
 add links ...
 
 UK National Grid
