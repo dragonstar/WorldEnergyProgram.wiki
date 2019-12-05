@@ -44,5 +44,11 @@ Chapter 1(d) states:- facilitate the emergence of a well-functioning and transpa
 
 [Google Power meter API](https://sites.google.com/site/powermeterpartners/google-meter-api)
 
+News and noteworthy
+
+[New fuels development](https://www.sciencedaily.com/news/matter_energy/alternative_fuels/)
+
+
+
 
 
