@@ -42,7 +42,7 @@ Chapter 1(d) states:- facilitate the emergence of a well-functioning and transpa
 
 **Measurent and API**
 
-(Google Power meter API)(https://sites.google.com/site/powermeterpartners/google-meter-api)
+[Google Power meter API](https://sites.google.com/site/powermeterpartners/google-meter-api)
 
 
 
