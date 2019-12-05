@@ -48,6 +48,9 @@ News and noteworthy
 
 [New fuels development](https://www.sciencedaily.com/news/matter_energy/alternative_fuels/)
 
+[Ultra high capacity Li Air Battery tech dev](https://www.sciencedaily.com/releases/2017/05/170517120733.htm)
+
+
 
 
 
